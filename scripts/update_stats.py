@@ -1570,6 +1570,150 @@ def update_periodic_records(leaderboard, records):
     return records
 
 
+
+TEAM_COLORS = {
+    "ANA": "#F47A38", "BOS": "#FFB81C", "BUF": "#003087", "CAR": "#CE1126", "CBJ": "#002654",
+    "CGY": "#C8102E", "CHI": "#CF0A2C", "COL": "#6F263D", "DAL": "#006847", "DET": "#CE1126",
+    "EDM": "#FF4C00", "FLA": "#C8102E", "LAK": "#111111", "MIN": "#154734", "MTL": "#AF1E2D",
+    "NJD": "#CE1126", "NSH": "#FFB81C", "NYI": "#00539B", "NYR": "#0038A8", "OTT": "#C52032",
+    "PHI": "#F74902", "PIT": "#FCB514", "SJS": "#006D75", "SEA": "#001628", "STL": "#002F87",
+    "TBL": "#002868", "TOR": "#00205B", "UTA": "#6CACE4", "VAN": "#00205B", "VGK": "#B4975A",
+    "WPG": "#041E42", "WSH": "#C8102E",
+}
+
+JOURS_FR = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+MOIS_FR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+           "septembre", "octobre", "novembre", "décembre"]
+
+
+def format_date_fr(d):
+    return f"{JOURS_FR[d.weekday()].capitalize()} {d.day} {MOIS_FR[d.month - 1]} {d.year}"
+
+
+def _period_label_fr(goal):
+    pd = goal.get("periodDescriptor", {}) or {}
+    n = pd.get("number")
+    tp = pd.get("periodType")
+    if tp == "OT":
+        return "Prolongation"
+    if tp == "SO":
+        return "Tirs de barrage"
+    return {1: "1re période", 2: "2e période", 3: "3e période"}.get(n, f"Période {n}")
+
+
+def _fmt_pct(v):
+    return f".{round(v * 1000):03d}" if v is not None else "—"
+
+
+def _team_out(t, records):
+    return {
+        "abbrev": t.get("abbrev", ""),
+        "name": (t.get("name") or {}).get("default", ""),
+        "logo": t.get("logo", ""),
+        "record": records.get(t.get("abbrev", ""), ""),
+        "score": t.get("score"),
+        "sog": t.get("sog"),
+        "color": TEAM_COLORS.get(t.get("abbrev", ""), "#425563"),
+    }
+
+
+def update_games_json(players_stats, all_skater_ids, all_goalie_ids):
+    """Regenere games.json pour la section LNH (matchs d'hier + matchs de ce soir).
+    Ne doit jamais faire echouer le run principal : toute erreur est loggee et ignoree."""
+    try:
+        tz = ZoneInfo("America/Toronto")
+        today = datetime.now(tz).date()
+        yesterday = today - timedelta(days=1)
+        pool_ids = set(all_skater_ids) | set(all_goalie_ids)
+        pool_by_team = {}
+        for pid, st in (players_stats or {}).items():
+            ab = (st.get("abbrev") or "").upper()
+            if ab:
+                pool_by_team.setdefault(ab, []).append(st)
+        for lst in pool_by_team.values():
+            lst.sort(key=lambda x: -(x.get("points") or 0))
+        standings = fetch_json("https://api-web.nhle.com/v1/standings/now")
+        records = {}
+        for s in standings.get("standings", []):
+            ab = s.get("teamAbbrev", {})
+            ab = ab.get("default", "") if isinstance(ab, dict) else ab
+            records[str(ab).upper()] = f"{s.get('wins')}-{s.get('losses')}-{s.get('otLosses')}"
+        score_y = fetch_json(f"https://api-web.nhle.com/v1/score/{yesterday.isoformat()}")
+        score_t = fetch_json(f"https://api-web.nhle.com/v1/score/{today.isoformat()}")
+        y_games = []
+        for g in score_y.get("games", []):
+            away, home = g.get("awayTeam", {}), g.get("homeTeam", {})
+            try:
+                box = fetch_json(f"https://api-web.nhle.com/v1/gamecenter/{g.get('id')}/boxscore")
+            except Exception as e:
+                print(f"Erreur boxscore {g.get('id')}: {e}")
+                box = {}
+            pbg = box.get("playerByGameStats", {}) or {}
+            goals = []
+            for gl in g.get("goals", []):
+                goals.append({
+                    "period": _period_label_fr(gl),
+                    "time": gl.get("timeInPeriod", ""),
+                    "scorer": {
+                        "id": gl.get("playerId"),
+                        "name": (gl.get("name") or {}).get("default", ""),
+                        "mugshot": gl.get("mugshot", ""),
+                        "team": gl.get("teamAbbrev", ""),
+                        "goalsToDate": gl.get("goalsToDate", 0),
+                        "pool": gl.get("playerId") in pool_ids,
+                    },
+                    "assists": [
+                        {"id": a.get("playerId"), "name": (a.get("name") or {}).get("default", ""),
+                         "pool": a.get("playerId") in pool_ids}
+                        for a in gl.get("assists", [])
+                    ],
+                    "awayScore": gl.get("awayScore"),
+                    "homeScore": gl.get("homeScore"),
+                })
+            goalies = []
+            for side, tab in (("awayTeam", away.get("abbrev", "")), ("homeTeam", home.get("abbrev", ""))):
+                for gk in (pbg.get(side, {}) or {}).get("goalies", []):
+                    if (gk.get("shotsAgainst") or 0) == 0 and not gk.get("decision"):
+                        continue
+                    pid = gk.get("playerId")
+                    goalies.append({
+                        "team": tab, "id": pid,
+                        "name": (gk.get("name") or {}).get("default", ""),
+                        "mugshot": f"https://assets.nhle.com/mugs/nhl/20262027/{tab}/{pid}.png",
+                        "decision": "V" if gk.get("decision") == "W" else ("D" if gk.get("decision") == "L" else ""),
+                        "shotsAgainst": gk.get("shotsAgainst"),
+                        "goalsAgainst": gk.get("goalsAgainst"),
+                        "saves": gk.get("saves"),
+                        "savePctg": _fmt_pct(gk.get("savePctg")),
+                        "pool": pid in pool_ids,
+                    })
+            y_games.append({"id": g.get("id"), "away": _team_out(away, records),
+                            "home": _team_out(home, records), "goals": goals, "goalies": goalies})
+
+        def to_et(utc):
+            dt = datetime.strptime(utc, "%Y-%m-%dT%H:%M:%SZ") - timedelta(hours=5)
+            return f"{dt.hour} h {dt.minute:02d}"
+
+        t_games = []
+        for g in score_t.get("games", []):
+            away, home = g.get("awayTeam", {}), g.get("homeTeam", {})
+            watch = []
+            for ab in (away.get("abbrev", ""), home.get("abbrev", "")):
+                watch += [p.get("name", "") for p in pool_by_team.get(ab, [])[:2]]
+            t_games.append({"away": _team_out(away, records), "home": _team_out(home, records),
+                            "startTime": to_et(g.get("startTimeUTC", "")), "watch": watch})
+        out = {
+            "generated_at": datetime.now().astimezone().isoformat(),
+            "yesterday": {"date": yesterday.isoformat(), "label": format_date_fr(yesterday), "games": y_games},
+            "tonight": {"date": today.isoformat(), "label": format_date_fr(today), "games": t_games},
+        }
+        with open("games.json", "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, indent=1)
+        print(f"OK — games.json : {len(y_games)} matchs hier, {len(t_games)} matchs ce soir")
+    except Exception as e:
+        print(f"Erreur games.json (ignoree) : {e}")
+
+
 def main():
     previous_ranks, previous_player_pts, previous_team_pts, existing_records = load_previous()
     records = load_records()
@@ -1807,6 +1951,8 @@ def main():
         "leaderboard": leaderboard,
         "players": players_unique,
     }
+
+    update_games_json(players_stats, all_skater_ids, all_goalie_ids)
 
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
