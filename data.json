@@ -1,6 +1,6 @@
 {
   "season": "20262027",
-  "updated_at": "2026-12-24T09:28:45.198132+00:00",
+  "updated_at": "2026-12-25T09:28:42.290582+00:00",
   "chart_dates": [
     "16 Oct",
     "23 Oct",
@@ -11,7 +11,8 @@
     "27 Nov",
     "04 Dec",
     "11 Dec",
-    "18 Dec"
+    "18 Dec",
+    "25 Dec"
   ],
   "stats_records": {
     "best_night": {
@@ -411,7 +412,7 @@
       "rank": 1,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 60,
+      "pts_last3": 42,
       "history": [
         304,
         440,
@@ -804,7 +805,7 @@
       "rank": 2,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 26,
       "history": [
         371,
         478,
@@ -1197,7 +1198,7 @@
       "rank": 3,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 59,
+      "pts_last3": 38,
       "history": [
         313,
         436,
@@ -1590,7 +1591,7 @@
       "rank": 4,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 51,
+      "pts_last3": 37,
       "history": [
         339,
         440,
@@ -1983,7 +1984,7 @@
       "rank": 5,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 62,
+      "pts_last3": 37,
       "history": [
         310,
         423,
@@ -2376,7 +2377,7 @@
       "rank": 6,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 51,
+      "pts_last3": 34,
       "history": [
         329,
         440,
@@ -2769,7 +2770,7 @@
       "rank": 7,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 61,
+      "pts_last3": 41,
       "history": [
         328,
         451,
@@ -3162,7 +3163,7 @@
       "rank": 8,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 43,
+      "pts_last3": 31,
       "history": [
         312,
         435,
@@ -3555,7 +3556,7 @@
       "rank": 9,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 51,
+      "pts_last3": 30,
       "history": [
         301,
         420,
@@ -3948,7 +3949,7 @@
       "rank": 10,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 50,
+      "pts_last3": 35,
       "history": [
         304,
         423,
@@ -4341,7 +4342,7 @@
       "rank": 11,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 57,
+      "pts_last3": 38,
       "history": [
         300,
         429,
@@ -4734,7 +4735,7 @@
       "rank": 12,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 65,
+      "pts_last3": 51,
       "history": [
         314,
         474,
@@ -5127,7 +5128,7 @@
       "rank": 13,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 49,
+      "pts_last3": 31,
       "history": [
         307,
         424,
@@ -5520,7 +5521,7 @@
       "rank": 14,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 41,
+      "pts_last3": 27,
       "history": [
         323,
         461,
@@ -5913,7 +5914,7 @@
       "rank": 15,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 49,
+      "pts_last3": 34,
       "history": [
         315,
         446,
@@ -6306,7 +6307,7 @@
       "rank": 16,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 36,
+      "pts_last3": 24,
       "history": [
         316,
         431,
@@ -6699,7 +6700,7 @@
       "rank": 17,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 60,
+      "pts_last3": 45,
       "history": [
         275,
         395,
@@ -7092,7 +7093,7 @@
       "rank": 18,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 50,
+      "pts_last3": 32,
       "history": [
         288,
         401,
@@ -7485,7 +7486,7 @@
       "rank": 19,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 44,
+      "pts_last3": 41,
       "history": [
         292,
         427,
@@ -7878,7 +7879,7 @@
       "rank": 20,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 60,
+      "pts_last3": 45,
       "history": [
         323,
         427,
@@ -8271,7 +8272,7 @@
       "rank": 21,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 56,
+      "pts_last3": 43,
       "history": [
         301,
         423,
@@ -8664,7 +8665,7 @@
       "rank": 22,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 37,
+      "pts_last3": 23,
       "history": [
         338,
         451,
@@ -9057,7 +9058,7 @@
       "rank": 23,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 36,
+      "pts_last3": 23,
       "history": [
         309,
         418,
@@ -9450,7 +9451,7 @@
       "rank": 24,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 47,
+      "pts_last3": 32,
       "history": [
         294,
         425,
@@ -9843,7 +9844,7 @@
       "rank": 25,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 45,
+      "pts_last3": 28,
       "history": [
         291,
         417,
@@ -10236,7 +10237,7 @@
       "rank": 26,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 44,
+      "pts_last3": 33,
       "history": [
         308,
         408,
@@ -10629,7 +10630,7 @@
       "rank": 27,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 56,
+      "pts_last3": 44,
       "history": [
         274,
         376,
@@ -11022,7 +11023,7 @@
       "rank": 28,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 41,
+      "pts_last3": 35,
       "history": [
         296,
         438,
@@ -11415,7 +11416,7 @@
       "rank": 29,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 43,
+      "pts_last3": 31,
       "history": [
         281,
         395,
@@ -11808,7 +11809,7 @@
       "rank": 30,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 22,
       "history": [
         300,
         424,
@@ -11842,7 +11843,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8480800,
@@ -12199,9 +12200,9 @@
       ],
       "trades": [],
       "rank": 31,
-      "rank_change": 2,
-      "trend": "up",
-      "pts_last3": 40,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 28,
       "history": [
         299,
         412,
@@ -12592,9 +12593,9 @@
       ],
       "trades": [],
       "rank": 32,
-      "rank_change": -1,
-      "trend": "down",
-      "pts_last3": 48,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 27,
       "history": [
         302,
         416,
@@ -12985,9 +12986,9 @@
       ],
       "trades": [],
       "rank": 33,
-      "rank_change": -1,
-      "trend": "down",
-      "pts_last3": 37,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 32,
       "history": [
         342,
         456,
@@ -13380,7 +13381,7 @@
       "rank": 34,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 36,
+      "pts_last3": 34,
       "history": [
         337,
         444,
@@ -13773,7 +13774,7 @@
       "rank": 35,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 54,
+      "pts_last3": 32,
       "history": [
         291,
         398,
@@ -14166,7 +14167,7 @@
       "rank": 36,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 50,
+      "pts_last3": 36,
       "history": [
         272,
         390,
@@ -14559,7 +14560,7 @@
       "rank": 37,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 46,
+      "pts_last3": 31,
       "history": [
         312,
         450,
@@ -14952,7 +14953,7 @@
       "rank": 38,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 38,
+      "pts_last3": 35,
       "history": [
         302,
         437,
@@ -15345,7 +15346,7 @@
       "rank": 39,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 49,
+      "pts_last3": 28,
       "history": [
         293,
         417,
@@ -15738,7 +15739,7 @@
       "rank": 40,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 51,
+      "pts_last3": 30,
       "history": [
         290,
         428,
@@ -16131,7 +16132,7 @@
       "rank": 41,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 39,
+      "pts_last3": 27,
       "history": [
         300,
         434,
@@ -16524,7 +16525,7 @@
       "rank": 42,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 37,
+      "pts_last3": 22,
       "history": [
         328,
         446,
@@ -16917,7 +16918,7 @@
       "rank": 43,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 26,
       "history": [
         267,
         380,
@@ -17310,7 +17311,7 @@
       "rank": 44,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 37,
+      "pts_last3": 35,
       "history": [
         297,
         408,
@@ -17703,7 +17704,7 @@
       "rank": 45,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 51,
+      "pts_last3": 35,
       "history": [
         279,
         393,
@@ -18096,7 +18097,7 @@
       "rank": 46,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 53,
+      "pts_last3": 40,
       "history": [
         280,
         398,
@@ -18489,7 +18490,7 @@
       "rank": 47,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 49,
+      "pts_last3": 31,
       "history": [
         310,
         433,
@@ -18882,7 +18883,7 @@
       "rank": 48,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 41,
+      "pts_last3": 37,
       "history": [
         295,
         420,
@@ -19275,7 +19276,7 @@
       "rank": 49,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 54,
+      "pts_last3": 37,
       "history": [
         264,
         382,
@@ -19668,7 +19669,7 @@
       "rank": 50,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 52,
+      "pts_last3": 34,
       "history": [
         269,
         371,
@@ -20061,7 +20062,7 @@
       "rank": 51,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 50,
+      "pts_last3": 42,
       "history": [
         300,
         421,
@@ -20454,7 +20455,7 @@
       "rank": 52,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 35,
       "history": [
         296,
         435,
@@ -20847,7 +20848,7 @@
       "rank": 53,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 32,
+      "pts_last3": 24,
       "history": [
         297,
         415,
@@ -21240,7 +21241,7 @@
       "rank": 54,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 47,
+      "pts_last3": 26,
       "history": [
         299,
         433,
@@ -21633,7 +21634,7 @@
       "rank": 55,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 43,
+      "pts_last3": 32,
       "history": [
         305,
         407,
@@ -22026,7 +22027,7 @@
       "rank": 56,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 50,
+      "pts_last3": 33,
       "history": [
         298,
         403,
@@ -22419,7 +22420,7 @@
       "rank": 57,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 48,
+      "pts_last3": 47,
       "history": [
         309,
         413,
@@ -22812,7 +22813,7 @@
       "rank": 58,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 47,
+      "pts_last3": 35,
       "history": [
         296,
         390,
@@ -23205,7 +23206,7 @@
       "rank": 59,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 45,
+      "pts_last3": 33,
       "history": [
         260,
         379,
@@ -23598,7 +23599,7 @@
       "rank": 60,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 35,
+      "pts_last3": 28,
       "history": [
         320,
         437,
@@ -23991,7 +23992,7 @@
       "rank": 61,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 35,
+      "pts_last3": 27,
       "history": [
         311,
         379,
@@ -24384,7 +24385,7 @@
       "rank": 62,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 36,
+      "pts_last3": 27,
       "history": [
         293,
         426,
@@ -24777,7 +24778,7 @@
       "rank": 63,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 39,
+      "pts_last3": 22,
       "history": [
         321,
         437,
@@ -25170,7 +25171,7 @@
       "rank": 64,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 29,
+      "pts_last3": 17,
       "history": [
         298,
         410,
@@ -25563,7 +25564,7 @@
       "rank": 65,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 27,
+      "pts_last3": 24,
       "history": [
         322,
         435,
@@ -25956,7 +25957,7 @@
       "rank": 66,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 36,
+      "pts_last3": 33,
       "history": [
         298,
         404,
@@ -26349,7 +26350,7 @@
       "rank": 67,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 46,
+      "pts_last3": 33,
       "history": [
         305,
         433,
@@ -26742,7 +26743,7 @@
       "rank": 68,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 56,
+      "pts_last3": 33,
       "history": [
         286,
         395,
@@ -27135,7 +27136,7 @@
       "rank": 69,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 55,
+      "pts_last3": 45,
       "history": [
         289,
         414,
@@ -27528,7 +27529,7 @@
       "rank": 70,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 41,
+      "pts_last3": 35,
       "history": [
         267,
         414,
@@ -27921,7 +27922,7 @@
       "rank": 71,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 42,
+      "pts_last3": 34,
       "history": [
         279,
         405,
@@ -28314,7 +28315,7 @@
       "rank": 72,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 51,
+      "pts_last3": 34,
       "history": [
         273,
         379,
@@ -28707,7 +28708,7 @@
       "rank": 73,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 34,
+      "pts_last3": 21,
       "history": [
         271,
         386,
@@ -29100,7 +29101,7 @@
       "rank": 74,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 44,
+      "pts_last3": 30,
       "history": [
         285,
         388,
@@ -29493,7 +29494,7 @@
       "rank": 75,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 35,
+      "pts_last3": 22,
       "history": [
         289,
         420,
@@ -29886,7 +29887,7 @@
       "rank": 76,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 42,
+      "pts_last3": 29,
       "history": [
         293,
         445,
@@ -30279,7 +30280,7 @@
       "rank": 77,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 48,
+      "pts_last3": 33,
       "history": [
         291,
         415,
@@ -30672,7 +30673,7 @@
       "rank": 78,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 31,
+      "pts_last3": 22,
       "history": [
         302,
         434,
@@ -31065,7 +31066,7 @@
       "rank": 79,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 32,
+      "pts_last3": 20,
       "history": [
         317,
         439,
@@ -31458,7 +31459,7 @@
       "rank": 80,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 45,
+      "pts_last3": 33,
       "history": [
         280,
         386,
@@ -31851,7 +31852,7 @@
       "rank": 81,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 32,
       "history": [
         291,
         409,
@@ -32244,7 +32245,7 @@
       "rank": 82,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 34,
+      "pts_last3": 27,
       "history": [
         294,
         390,
@@ -32637,7 +32638,7 @@
       "rank": 83,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 38,
+      "pts_last3": 23,
       "history": [
         285,
         390,
@@ -33030,7 +33031,7 @@
       "rank": 84,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 42,
+      "pts_last3": 26,
       "history": [
         304,
         413,
@@ -33423,7 +33424,7 @@
       "rank": 85,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 45,
+      "pts_last3": 30,
       "history": [
         286,
         384,
@@ -33816,7 +33817,7 @@
       "rank": 86,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 29,
+      "pts_last3": 17,
       "history": [
         338,
         451,
@@ -34209,7 +34210,7 @@
       "rank": 87,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 43,
+      "pts_last3": 26,
       "history": [
         259,
         386,
@@ -34602,7 +34603,7 @@
       "rank": 88,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 27,
       "history": [
         277,
         408,
@@ -34995,7 +34996,7 @@
       "rank": 89,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 28,
       "history": [
         302,
         406,
@@ -35388,7 +35389,7 @@
       "rank": 90,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 49,
+      "pts_last3": 40,
       "history": [
         302,
         429,
@@ -35781,7 +35782,7 @@
       "rank": 91,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 32,
+      "pts_last3": 28,
       "history": [
         290,
         402,
@@ -36174,7 +36175,7 @@
       "rank": 92,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 39,
+      "pts_last3": 27,
       "history": [
         317,
         431,
@@ -36567,7 +36568,7 @@
       "rank": 93,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 33,
+      "pts_last3": 21,
       "history": [
         271,
         391,
@@ -36960,7 +36961,7 @@
       "rank": 94,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 33,
+      "pts_last3": 32,
       "history": [
         279,
         376,
@@ -37353,7 +37354,7 @@
       "rank": 95,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 30,
+      "pts_last3": 24,
       "history": [
         301,
         407,
@@ -37746,7 +37747,7 @@
       "rank": 96,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 36,
+      "pts_last3": 27,
       "history": [
         283,
         387,
@@ -38139,7 +38140,7 @@
       "rank": 97,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 17,
       "history": [
         247,
         366,
@@ -38532,7 +38533,7 @@
       "rank": 98,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 30,
+      "pts_last3": 25,
       "history": [
         276,
         380,
@@ -38925,7 +38926,7 @@
       "rank": 99,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 35,
+      "pts_last3": 23,
       "history": [
         277,
         418,
@@ -39318,7 +39319,7 @@
       "rank": 100,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 39,
+      "pts_last3": 28,
       "history": [
         285,
         389,
@@ -39711,7 +39712,7 @@
       "rank": 101,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 33,
       "history": [
         269,
         377,
@@ -40104,7 +40105,7 @@
       "rank": 102,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 30,
+      "pts_last3": 21,
       "history": [
         283,
         400,
@@ -40497,7 +40498,7 @@
       "rank": 103,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 36,
+      "pts_last3": 27,
       "history": [
         275,
         409,
@@ -40890,7 +40891,7 @@
       "rank": 104,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 25,
+      "pts_last3": 24,
       "history": [
         325,
         427,
@@ -41283,7 +41284,7 @@
       "rank": 105,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 32,
+      "pts_last3": 21,
       "history": [
         296,
         404,
@@ -41676,7 +41677,7 @@
       "rank": 106,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 34,
+      "pts_last3": 23,
       "history": [
         268,
         403,
@@ -42069,7 +42070,7 @@
       "rank": 107,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 35,
+      "pts_last3": 20,
       "history": [
         282,
         400,
@@ -42462,7 +42463,7 @@
       "rank": 108,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 28,
+      "pts_last3": 19,
       "history": [
         276,
         368,
@@ -42855,7 +42856,7 @@
       "rank": 109,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 29,
+      "pts_last3": 21,
       "history": [
         303,
         425,
@@ -43248,7 +43249,7 @@
       "rank": 110,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 41,
+      "pts_last3": 30,
       "history": [
         289,
         411,
@@ -43641,7 +43642,7 @@
       "rank": 111,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 31,
+      "pts_last3": 17,
       "history": [
         289,
         419,
@@ -44034,7 +44035,7 @@
       "rank": 112,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 26,
+      "pts_last3": 22,
       "history": [
         281,
         373,
@@ -44427,7 +44428,7 @@
       "rank": 113,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 47,
+      "pts_last3": 29,
       "history": [
         269,
         403,
@@ -44820,7 +44821,7 @@
       "rank": 114,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 43,
+      "pts_last3": 35,
       "history": [
         288,
         383,
@@ -45213,7 +45214,7 @@
       "rank": 115,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 46,
+      "pts_last3": 29,
       "history": [
         273,
         373,
@@ -45606,7 +45607,7 @@
       "rank": 116,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 37,
+      "pts_last3": 33,
       "history": [
         312,
         409,
@@ -45999,7 +46000,7 @@
       "rank": 117,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 36,
+      "pts_last3": 29,
       "history": [
         267,
         387,
@@ -46392,7 +46393,7 @@
       "rank": 118,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 47,
+      "pts_last3": 41,
       "history": [
         261,
         363,
@@ -46785,7 +46786,7 @@
       "rank": 119,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 38,
+      "pts_last3": 30,
       "history": [
         264,
         362,
@@ -47178,7 +47179,7 @@
       "rank": 120,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 32,
+      "pts_last3": 23,
       "history": [
         291,
         409,
@@ -47571,7 +47572,7 @@
       "rank": 121,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 39,
+      "pts_last3": 27,
       "history": [
         303,
         406,
@@ -47964,7 +47965,7 @@
       "rank": 122,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 39,
+      "pts_last3": 27,
       "history": [
         268,
         396,
@@ -48357,7 +48358,7 @@
       "rank": 123,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 35,
+      "pts_last3": 24,
       "history": [
         298,
         407,
@@ -48750,7 +48751,7 @@
       "rank": 124,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 28,
+      "pts_last3": 20,
       "history": [
         291,
         392,
@@ -49143,7 +49144,7 @@
       "rank": 125,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 35,
       "history": [
         258,
         359,
@@ -49536,7 +49537,7 @@
       "rank": 126,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 23,
+      "pts_last3": 15,
       "history": [
         297,
         429,
@@ -49929,7 +49930,7 @@
       "rank": 127,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 51,
+      "pts_last3": 38,
       "history": [
         276,
         393,
@@ -50322,7 +50323,7 @@
       "rank": 128,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 35,
+      "pts_last3": 18,
       "history": [
         264,
         382,
@@ -50715,7 +50716,7 @@
       "rank": 129,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 30,
+      "pts_last3": 25,
       "history": [
         288,
         393,
@@ -51108,7 +51109,7 @@
       "rank": 130,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 30,
+      "pts_last3": 21,
       "history": [
         290,
         415,
@@ -51501,7 +51502,7 @@
       "rank": 131,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 30,
+      "pts_last3": 21,
       "history": [
         289,
         414,
@@ -51894,7 +51895,7 @@
       "rank": 132,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 27,
+      "pts_last3": 21,
       "history": [
         297,
         408,
@@ -52287,7 +52288,7 @@
       "rank": 133,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 49,
+      "pts_last3": 30,
       "history": [
         269,
         356,
@@ -52680,7 +52681,7 @@
       "rank": 134,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 33,
+      "pts_last3": 24,
       "history": [
         286,
         415,
@@ -53073,7 +53074,7 @@
       "rank": 135,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 33,
+      "pts_last3": 24,
       "history": [
         249,
         357,
@@ -53466,7 +53467,7 @@
       "rank": 136,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 31,
+      "pts_last3": 25,
       "history": [
         292,
         391,
@@ -53859,7 +53860,7 @@
       "rank": 137,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 38,
+      "pts_last3": 30,
       "history": [
         259,
         372,
@@ -54252,7 +54253,7 @@
       "rank": 138,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 32,
       "history": [
         257,
         372,
@@ -54645,7 +54646,7 @@
       "rank": 139,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 28,
+      "pts_last3": 20,
       "history": [
         241,
         352,
@@ -55038,7 +55039,7 @@
       "rank": 140,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 51,
+      "pts_last3": 28,
       "history": [
         254,
         356,
@@ -55431,7 +55432,7 @@
       "rank": 141,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 21,
+      "pts_last3": 16,
       "history": [
         286,
         389,
@@ -55824,7 +55825,7 @@
       "rank": 142,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 26,
+      "pts_last3": 16,
       "history": [
         300,
         396,
@@ -56217,7 +56218,7 @@
       "rank": 143,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 30,
+      "pts_last3": 24,
       "history": [
         306,
         411,
@@ -56610,7 +56611,7 @@
       "rank": 144,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 29,
+      "pts_last3": 23,
       "history": [
         278,
         393,
@@ -57003,7 +57004,7 @@
       "rank": 145,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 34,
+      "pts_last3": 33,
       "history": [
         272,
         363,
@@ -57396,7 +57397,7 @@
       "rank": 146,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 40,
+      "pts_last3": 34,
       "history": [
         242,
         353,
@@ -57789,7 +57790,7 @@
       "rank": 147,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 27,
+      "pts_last3": 20,
       "history": [
         249,
         371,
@@ -58182,7 +58183,7 @@
       "rank": 148,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 31,
+      "pts_last3": 26,
       "history": [
         278,
         387,
@@ -58968,7 +58969,7 @@
       "rank": 150,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 31,
+      "pts_last3": 19,
       "history": [
         280,
         385,
@@ -59361,7 +59362,7 @@
       "rank": 151,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 33,
+      "pts_last3": 16,
       "history": [
         282,
         405,
@@ -59754,7 +59755,7 @@
       "rank": 152,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 36,
+      "pts_last3": 28,
       "history": [
         241,
         331,
@@ -60147,7 +60148,7 @@
       "rank": 153,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 55,
+      "pts_last3": 48,
       "history": [
         257,
         375,
@@ -60540,7 +60541,7 @@
       "rank": 154,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 30,
+      "pts_last3": 27,
       "history": [
         254,
         355,
@@ -60933,7 +60934,7 @@
       "rank": 155,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 43,
+      "pts_last3": 21,
       "history": [
         282,
         406,
@@ -60967,7 +60968,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8483457,
@@ -61324,9 +61325,9 @@
       ],
       "trades": [],
       "rank": 156,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 36,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 23,
       "history": [
         259,
         382,
@@ -61717,9 +61718,9 @@
       ],
       "trades": [],
       "rank": 157,
-      "rank_change": -1,
-      "trend": "down",
-      "pts_last3": 22,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 19,
       "history": [
         281,
         395,
@@ -61753,7 +61754,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8478178,
@@ -62112,7 +62113,7 @@
       "rank": 158,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 29,
+      "pts_last3": 18,
       "history": [
         286,
         370,
@@ -62505,7 +62506,7 @@
       "rank": 159,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 30,
+      "pts_last3": 25,
       "history": [
         286,
         403,
@@ -62898,7 +62899,7 @@
       "rank": 160,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 42,
+      "pts_last3": 40,
       "history": [
         229,
         343,
@@ -63291,7 +63292,7 @@
       "rank": 161,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 35,
+      "pts_last3": 25,
       "history": [
         271,
         383,
@@ -63684,7 +63685,7 @@
       "rank": 162,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 42,
+      "pts_last3": 33,
       "history": [
         254,
         366,
@@ -64077,7 +64078,7 @@
       "rank": 163,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 33,
+      "pts_last3": 30,
       "history": [
         225,
         338,
@@ -64470,7 +64471,7 @@
       "rank": 164,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 32,
+      "pts_last3": 20,
       "history": [
         272,
         397,
@@ -64863,7 +64864,7 @@
       "rank": 165,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 37,
+      "pts_last3": 26,
       "history": [
         241,
         324,
@@ -65256,7 +65257,7 @@
       "rank": 166,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 26,
+      "pts_last3": 20,
       "history": [
         268,
         381,
@@ -65649,7 +65650,7 @@
       "rank": 167,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 36,
+      "pts_last3": 30,
       "history": [
         246,
         371,
@@ -65683,7 +65684,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8483457,
@@ -66042,7 +66043,7 @@
       "rank": 168,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 33,
+      "pts_last3": 20,
       "history": [
         300,
         400,
@@ -66435,7 +66436,7 @@
       "rank": 169,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 34,
+      "pts_last3": 24,
       "history": [
         278,
         400,
@@ -66828,7 +66829,7 @@
       "rank": 170,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 18,
+      "pts_last3": 14,
       "history": [
         248,
         361,
@@ -67221,7 +67222,7 @@
       "rank": 171,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 41,
+      "pts_last3": 27,
       "history": [
         246,
         342,
@@ -67614,7 +67615,7 @@
       "rank": 172,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 25,
+      "pts_last3": 24,
       "history": [
         221,
         308,
@@ -68007,7 +68008,7 @@
       "rank": 173,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 34,
+      "pts_last3": 17,
       "history": [
         278,
         391,
@@ -68400,7 +68401,7 @@
       "rank": 174,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 30,
+      "pts_last3": 23,
       "history": [
         261,
         360,
@@ -68793,7 +68794,7 @@
       "rank": 175,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 25,
+      "pts_last3": 20,
       "history": [
         267,
         368,
@@ -69186,7 +69187,7 @@
       "rank": 176,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 37,
+      "pts_last3": 31,
       "history": [
         231,
         332,
@@ -69579,7 +69580,7 @@
       "rank": 177,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 31,
+      "pts_last3": 22,
       "history": [
         258,
         351,
@@ -71063,7 +71064,7 @@
       "wins": 0,
       "shutouts": 0,
       "otLosses": 0,
-      "pts_last": 2
+      "pts_last": 0
     },
     {
       "id": 8477493,
